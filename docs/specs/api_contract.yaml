@@ -1,0 +1,575 @@
+openapi: 3.1.0
+info:
+  title: Derived API Contract
+  version: 1.0.0
+paths:
+  /api/v1/aprobaciones:
+    get:
+      operationId: get_api_v1_aprobaciones
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/aprobaciones/pendientes:
+    get:
+      operationId: get_api_v1_aprobaciones_pendientes
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/aprobaciones/{aprobacion_id}:
+    get:
+      operationId: get_api_v1_aprobaciones_aprobacion_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/aprobaciones/{aprobacion_id}/aprobar:
+    post:
+      operationId: post_api_v1_aprobaciones_aprobacion_id_aprobar
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/aprobaciones/{aprobacion_id}/rechazar:
+    post:
+      operationId: post_api_v1_aprobaciones_aprobacion_id_rechazar
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/auditoria/advertencias:
+    get:
+      operationId: get_api_v1_auditoria_advertencias
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/auditoria/historico:
+    get:
+      operationId: get_api_v1_auditoria_historico
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/auditoria/historico/indicador/{indicador_id}:
+    get:
+      operationId: get_api_v1_auditoria_historico_indicador_indicador_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/auth/login:
+    post:
+      operationId: post_api_v1_auth_login
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/auth/logout:
+    post:
+      operationId: post_api_v1_auth_logout
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/auth/me:
+    get:
+      operationId: get_api_v1_auth_me
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/auth/refresh:
+    post:
+      operationId: post_api_v1_auth_refresh
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/indicadores:
+    get:
+      operationId: get_api_v1_indicadores
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    post:
+      operationId: post_api_v1_indicadores
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/indicadores/{indicador_id}:
+    delete:
+      operationId: delete_api_v1_indicadores_indicador_id
+      responses:
+        '204':
+          description: Derived from SPEC.md
+    get:
+      operationId: get_api_v1_indicadores_indicador_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    put:
+      operationId: put_api_v1_indicadores_indicador_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/indicadores/{indicador_id}/advertencias:
+    post:
+      operationId: post_api_v1_indicadores_indicador_id_advertencias
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/indicadores/{indicador_id}/enviar-aprobacion:
+    post:
+      operationId: post_api_v1_indicadores_indicador_id_enviar_aprobacion
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/indicadores/{indicador_id}/historico:
+    get:
+      operationId: get_api_v1_indicadores_indicador_id_historico
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/indicadores/{indicador_id}/valor:
+    patch:
+      operationId: patch_api_v1_indicadores_indicador_id_valor
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/modulos:
+    get:
+      operationId: get_api_v1_modulos
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    post:
+      operationId: post_api_v1_modulos
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/modulos/{modulo_id}:
+    delete:
+      operationId: delete_api_v1_modulos_modulo_id
+      responses:
+        '204':
+          description: Derived from SPEC.md
+    get:
+      operationId: get_api_v1_modulos_modulo_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    put:
+      operationId: put_api_v1_modulos_modulo_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/permisos:
+    get:
+      operationId: get_api_v1_permisos
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    post:
+      operationId: post_api_v1_permisos
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/public/export/indicador/{indicador_id}/pdf:
+    get:
+      operationId: get_api_v1_public_export_indicador_indicador_id_pdf
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/public/export/modulo/{modulo_id}/csv:
+    get:
+      operationId: get_api_v1_public_export_modulo_modulo_id_csv
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/public/export/modulo/{modulo_id}/pdf:
+    get:
+      operationId: get_api_v1_public_export_modulo_modulo_id_pdf
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/public/indicadores/{indicador_id}:
+    get:
+      operationId: get_api_v1_public_indicadores_indicador_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/public/indicadores/{indicador_id}/historico:
+    get:
+      operationId: get_api_v1_public_indicadores_indicador_id_historico
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/public/modulos:
+    get:
+      operationId: get_api_v1_public_modulos
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/public/modulos/{modulo_id}/indicadores:
+    get:
+      operationId: get_api_v1_public_modulos_modulo_id_indicadores
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/reportes/indicador/{indicador_id}:
+    get:
+      operationId: get_api_v1_reportes_indicador_indicador_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/reportes/indicadores:
+    get:
+      operationId: get_api_v1_reportes_indicadores
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/reportes/modulo/{modulo_id}:
+    get:
+      operationId: get_api_v1_reportes_modulo_modulo_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/v1/roles:
+    get:
+      operationId: get_api_v1_roles
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    post:
+      operationId: post_api_v1_roles
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/roles/{rol_id}:
+    delete:
+      operationId: delete_api_v1_roles_rol_id
+      responses:
+        '204':
+          description: Derived from SPEC.md
+  /api/v1/roles/{rol_id}/permisos:
+    get:
+      operationId: get_api_v1_roles_rol_id_permisos
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    put:
+      operationId: put_api_v1_roles_rol_id_permisos
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/usuarios:
+    get:
+      operationId: get_api_v1_usuarios
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    post:
+      operationId: post_api_v1_usuarios
+      responses:
+        '201':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/usuarios/{usuario_id}:
+    delete:
+      operationId: delete_api_v1_usuarios_usuario_id
+      responses:
+        '204':
+          description: Derived from SPEC.md
+    get:
+      operationId: get_api_v1_usuarios_usuario_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+    put:
+      operationId: put_api_v1_usuarios_usuario_id
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+  /api/v1/usuarios/{usuario_id}/password:
+    patch:
+      operationId: patch_api_v1_usuarios_usuario_id_password
+      responses:
+        '200':
+          description: Derived from SPEC.md
+          content:
+            application/json:
+              schema:
+                type: object
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object

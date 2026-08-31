@@ -1,0 +1,53 @@
+export const tokens = {
+  colors: {
+    primary_blue: '#003DA5',
+    neutral_white: '#FFFFFF',
+    accent_red: '#D52B1E',
+    neutral_gray_light: '#F2F2F2',
+    status_green: '#28A745',
+    status_yellow: '#FFC107',
+    text_dark: '#333333',
+    text_light: '#666666',
+  },
+  typography: {
+    font_family_base: 'Inter, sans-serif',
+    font_size_base: '16px',
+    font_size_h1: '36px',
+    font_size_h2: '28px',
+    font_size_h3: '22px',
+    font_size_small: '14px',
+    line_height_base: '1.5',
+    font_weight_regular: '400',
+    font_weight_medium: '500',
+    font_weight_bold: '700',
+  },
+  spacing: {
+    xxs: '4px',
+    xs: '8px',
+    sm: '16px',
+    md: '24px',
+    lg: '32px',
+    xl: '48px',
+    xxl: '64px',
+  },
+  radii: {
+    none: '0px',
+    sm: '4px',
+    md: '8px',
+    lg: '12px',
+  },
+  shadows: {
+    sm: '0px 1px 3px rgba(0, 0, 0, 0.1)',
+    md: '0px 4px 6px rgba(0, 0, 0, 0.1)',
+  },
+  icon_image_style: {
+    icon_style: 'Íconos de línea (outline) simples y reconocibles, para mantener la claridad y la ligereza visual.',
+    image_style: 'Imágenes mínimas, enfocadas en gráficos de datos claros y directos.',
+  },
+  motion_interaction: {
+    duration_short: '0.15s',
+    duration_medium: '0.3s',
+    easing_ease_in_out: 'cubic-bezier(0.4, 0, 0.2, 1)',
+    interaction_feedback: 'Estados de hover y focus claros para todos los elementos interactivos, esenciales para la accesibilidad y la usabilidad.',
+  },
+};
